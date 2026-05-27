@@ -1,0 +1,45 @@
+@media print {
+
+  nav,
+  .topbar,
+  .hero,
+  footer,
+  .info-strap,
+  .social-links {
+    display: none;
+  }
+
+  .info-video iframe {
+    display: none !important;
+  }
+
+  /* Visa en liten notis istället */
+  .info-video .container::after {
+    content: "Video available on the website (not included in print).";
+    display: block;
+    margin-top: 12px;
+    font-style: italic;
+    color: #000;
+  }
+
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  /* All brödtext svart */
+  p, li {
+    color: #000 !important;
+  }
+
+  /* Ta bort skuggor och box-effekter */
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  a::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+  }
+}
